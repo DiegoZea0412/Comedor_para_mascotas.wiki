@@ -11,7 +11,8 @@ Dispensador de comida planeado con control a distancia el cual ayuda a nuestras 
   
 ![Dispensador de comida para mascotas](https://github.com/DiegoZea0412/Comedor_para_mascotas/assets/144504347/8afde34b-d3a3-4bb1-9bf7-c408ed47cceb)
 
-espacio para banner
+![banner taller](https://github.com/DiegoZea0412/Comedor_para_mascotas/assets/144504347/ab533bcc-c220-4137-8b3e-9c05822cc8a1)
 
-Video explicativo 
+# Video explicativo 
+https://youtu.be/r1HtruMf9OQ
 
