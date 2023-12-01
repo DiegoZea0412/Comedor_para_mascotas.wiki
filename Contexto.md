@@ -14,9 +14,9 @@ El dispensador tiene un costo económico y su producción puede ser fácilmente 
 
 # Cronograma
 
-semana 1 (7 ago - 20 oct): aprendizaje básico de electrónica y programación de microcontroladores
-semana 2 (23 oct - 27 oct): búsqueda de componentes y diseños 3D 
-semana 3 (30 oct - 3 nov): pruebas con componentes y códigos fuente para controladores 
-semana 4 (6 nov - 17 nov): creación de la estructura externa y ensamblaje
-semana 5 (20 nov - 24 nov): pruebas sobre el funcionamiento simultaneo y corrección de errores
-semana 6 (27 nov - 1 dic): presentación final y resultados obtenidos, prototipo funcional 
+* semana 1 (7 ago - 20 oct): aprendizaje básico de electrónica y programación de microcontroladores
+* semana 2 (23 oct - 27 oct): búsqueda de componentes y diseños 3D 
+* semana 3 (30 oct - 3 nov): pruebas con componentes y códigos fuente para controladores 
+* semana 4 (6 nov - 17 nov): creación de la estructura externa y ensamblaje
+* semana 5 (20 nov - 24 nov): pruebas sobre el funcionamiento simultaneo y corrección de errores
+* semana 6 (27 nov - 1 dic): presentación final y resultados obtenidos, prototipo funcional 
